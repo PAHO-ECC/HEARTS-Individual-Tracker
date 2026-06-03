@@ -204,5 +204,5 @@ See [LICENSE](LICENSE).
 
 ## Contact
 
-**Pan American Health Organization — Eastern Caribbean Countries (PAHO ECC)**  
-For technical support or deployment assistance, contact the PAHO ECC Health Information and Analysis team.
+**Pan American Health Organization Office for Barbados and the Eastern Caribbean Countries (PAHO-ECC)**  
+For technical support or deployment assistance, contact the PAHO Office for Barbados and the Eastern Caribbean Countries.
